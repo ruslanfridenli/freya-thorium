@@ -38,3 +38,4 @@
 - patch 35 — freya thorium — memepad studio
 - patch 36 — freya thorium — memepad studio
 - patch 37 — freya thorium — memepad studio
+- patch 38 — freya thorium — memepad studio
