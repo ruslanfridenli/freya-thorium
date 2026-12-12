@@ -65,3 +65,4 @@
 - patch 5 — freya thorium — memepad studio
 - patch 6 — freya thorium — memepad studio
 - patch 7 — freya thorium — memepad studio
+- patch 8 — freya thorium — memepad studio
