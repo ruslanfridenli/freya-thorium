@@ -82,3 +82,4 @@
 - patch 22 — freya thorium — memepad studio
 - patch 23 — freya thorium — memepad studio
 - patch 24 — freya thorium — memepad studio
+- patch 25 — freya thorium — memepad studio
