@@ -143,3 +143,4 @@
 - patch 103 — freya thorium — memepad studio
 - patch 104 — freya thorium — memepad studio
 - patch 105 — freya thorium — memepad studio
+- patch 106 — freya thorium — memepad studio
