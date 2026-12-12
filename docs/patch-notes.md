@@ -108,3 +108,4 @@
 - patch 48 — freya thorium — memepad studio
 - patch 49 — freya thorium — memepad studio
 - patch 50 — freya thorium — memepad studio
+- patch 54 — freya thorium — memepad studio
