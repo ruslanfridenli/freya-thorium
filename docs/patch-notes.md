@@ -74,3 +74,4 @@
 - patch 14 — freya thorium — memepad studio
 - patch 15 — freya thorium — memepad studio
 - patch 16 — freya thorium — memepad studio
+- patch 17 — freya thorium — memepad studio
