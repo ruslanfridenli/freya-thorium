@@ -132,3 +132,4 @@
 - patch 92 — freya thorium — memepad studio
 - patch 93 — freya thorium — memepad studio
 - patch 94 — freya thorium — memepad studio
+- patch 95 — freya thorium — memepad studio
