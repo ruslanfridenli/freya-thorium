@@ -1,6 +1,6 @@
-# Freya Thorium — Memepad Studio
+# freya thorium — memepad studio
 
-A memecoin bonding-curve simulator: name your token, hit deploy and watch a live simulated price feed, market cap, holder growth and equity curve — ribbit energy included.
+a memecoin bonding-curve simulator: name your token, hit deploy and watch a live simulated price feed, market cap, holder growth and equity curve — ribbit energy included.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A memecoin bonding-curve simulator: name your token, hit deploy and watch a live
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20typescript-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/freya-thorium/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/freya-thorium/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A memecoin bonding-curve simulator: name your token, hit deploy and watch a live
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Bonding-curve price simulation with live feed
-- Market cap, holder count and liquidity tracking
-- Canvas equity curve with glow rendering
-- Custom token name & symbol
-- Persistent hype mechanics
-- English/German interface
+- bonding-curve price simulation with live feed
+- market cap, holder count and liquidity tracking
+- canvas equity curve with glow rendering
+- custom token name & symbol
+- persistent hype mechanics
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/freya-thorium.git
@@ -40,26 +40,26 @@ cd freya-thorium
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Freya Thorium — Memepad Studio
+### freya thorium — memepad studio
 
-Ein Memecoin-Bonding-Curve-Simulator: Token benennen, deployen und Live-Kursfeed, Market Cap, Halterwachstum und Kurslinie beobachten — ribbit-Energie inklusive.
+ein memecoin-bonding-curve-simulator: token benennen, deployen und live-kursfeed, market cap, halterwachstum und kurslinie beobachten — ribbit-energie inklusive.
 
-### Funktionen
+### funktionen
 
-- Bonding-Curve-Kurssimulation mit Live-Feed
-- Market Cap, Halterzahl und Liquiditäts-Tracking
-- Canvas-Kurslinie mit Glow
-- Eigener Token-Name & -Symbol
-- Persistente Hype-Mechanik
-- Englische/deutsche Oberfläche
+- bonding-curve-kurssimulation mit live-feed
+- market cap, halterzahl und liquiditäts-tracking
+- canvas-kurslinie mit glow
+- eigener token-name & -symbol
+- persistente hype-mechanik
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/freya-thorium.git
@@ -67,18 +67,14 @@ cd freya-thorium
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
