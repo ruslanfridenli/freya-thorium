@@ -86,3 +86,4 @@
 - patch 26 — freya thorium — memepad studio
 - patch 27 — freya thorium — memepad studio
 - patch 28 — freya thorium — memepad studio
+- patch 29 — freya thorium — memepad studio
