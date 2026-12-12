@@ -124,3 +124,4 @@
 - patch 84 — freya thorium — memepad studio
 - patch 85 — freya thorium — memepad studio
 - patch 86 — freya thorium — memepad studio
+- patch 87 — freya thorium — memepad studio
